@@ -15,7 +15,7 @@ You should see `1 passed`. The report viewer prints `Report ready: 3 rows.` on i
 
 The `starter` tag marks this shared starting point for both builds.
 
-Open this checkout in your coding assistant and paste the first prompt. The prompts use `/ca-design-proposal` for Claude Code. In Codex, change it to `$ca-design-proposal` before sending each prompt.
+Open this checkout in your coding assistant and paste the first prompt. The prompts use `/design-proposal` for Claude Code. In Codex, change it to `$design-proposal` before sending each prompt.
 
 Review the proposal and its diagrams and ask for any revisions. When the design fits, reply, “Approved. Implement this milestone and run its checks.” Before pasting the next prompt, try the report viewer and run the tests again.
 
@@ -41,7 +41,7 @@ With a limit of three attempts, the viewer should get the report eventually.
 With a limit of two, it should get the ReportNotReady exception from its
 second read. A permission error should reach the viewer immediately.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## 2. Let callers choose how long to wait
@@ -62,7 +62,7 @@ succeeds, the viewer should get the report. If all four reads fail, it
 should get the fourth exception without another wait. I'd like to check
 those waits without sleeping in a test.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## 3. Decide whether there’s time for another attempt
@@ -83,5 +83,5 @@ it's still being prepared, the viewer should get the ReportNotReady exception
 from that second read without another wait. I'd like to check both outcomes
 with a clock we can control.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
