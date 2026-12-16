@@ -22,7 +22,7 @@ With a limit of three attempts, the viewer should get the report eventually.
 With a limit of two, it should get the ReportNotReady exception from its
 second read. A permission error should reach the viewer immediately.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## 2. Let callers choose how long to wait
@@ -43,7 +43,7 @@ succeeds, the viewer should get the report. If all four reads fail, it
 should get the fourth exception without another wait. I'd like to check
 those waits without sleeping in a test.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## 3. Decide whether there’s time for another attempt
@@ -64,5 +64,5 @@ it's still being prepared, the viewer should get the ReportNotReady exception
 from that second read without another wait. I'd like to check both outcomes
 with a clock we can control.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```

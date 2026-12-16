@@ -14,10 +14,10 @@ presented as part of this run.
 Each proposal and implementation report was saved when presented in chat. The
 reports keep the original build-session commit subjects. Each chapter’s “Repeat
 the checks” section gives the subject of the corresponding implementation on
-`codex`. Prompts are extracted verbatim from
-`docs/build-prompts.md`. No hidden reasoning or tool-execution transcript is included.
+`codex`. The published prompts match `docs/build-prompts.md` and use the short
+skill name. No hidden reasoning or tool-execution transcript is included.
 
-The installed `ca-design-proposal` instructions and reference guides govern the
+The installed `design-proposal` instructions and reference guides govern the
 proposals. Their file hashes and the observed runtime qualification limitation are
 in [skill-provenance.json](skill-provenance.json). The source-evidence workflow
 requires no Design Graph, and no historical `.assurance/` records are included.

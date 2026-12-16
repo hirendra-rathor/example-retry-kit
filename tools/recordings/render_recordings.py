@@ -45,7 +45,7 @@ def render_chapter(checkpoint, baseline, neighbors):
         "## Repeat the checks",
         f"The proposal started from {baseline}. The build session recorded **{checkpoint['tests']} passing tests**. To repeat the checks at this milestone, check out `{checkpoint['subject']}` from the history of the `codex` branch and run these commands.",
         f"```sh\n{execution['command']}\nuv run --locked python -m pytest -q\n```",
-        f"[Original prompt]({prefix}/prompt.txt) · [Saved proposal]({prefix}/proposal.md) · [Saved implementation report]({prefix}/implementation.md)",
+        f"[Saved prompt]({prefix}/prompt.txt) · [Saved proposal]({prefix}/proposal.md) · [Saved implementation report]({prefix}/implementation.md)",
         " · ".join(["[Recording index](README.md)", *neighbors]),
     ]
     (MILESTONES / f"{slug}.md").write_text("\n\n".join(sections) + "\n")
