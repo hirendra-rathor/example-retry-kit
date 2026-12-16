@@ -18,7 +18,7 @@ it's still being prepared, the viewer should get the ReportNotReady exception
 from that second read without another wait. I'd like to check both outcomes
 with a clock we can control.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## Recorded proposal
@@ -105,6 +105,6 @@ uv run --locked python examples/read_with_budget.py
 uv run --locked python -m pytest -q
 ```
 
-[Original prompt](assets/03-elapsed-budget/prompt.txt) · [Saved proposal](assets/03-elapsed-budget/proposal.md) · [Saved implementation report](assets/03-elapsed-budget/implementation.md)
+[Saved prompt](assets/03-elapsed-budget/prompt.txt) · [Saved proposal](assets/03-elapsed-budget/proposal.md) · [Saved implementation report](assets/03-elapsed-budget/implementation.md)
 
 [Recording index](README.md) · [Previous milestone](02-capped-backoff.md)

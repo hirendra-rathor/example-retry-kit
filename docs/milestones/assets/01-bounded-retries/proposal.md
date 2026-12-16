@@ -4,7 +4,7 @@ Application authors need Retry Kit to recover from selected transient failures w
 
 **Intentions, capabilities, and rules.** The shared starter contains an importable package and a report reader that always succeeds; its one smoke test confirms installation and output. It cannot retry a caller’s operation. The proposed capability lets an application select eligible exception classes and a total attempt count. Three attempts includes the initial call. A success returns the original object immediately; an unrelated failure escapes immediately; exhaustion re-raises the last eligible exception without wrapping it.
 
-The prompt says both “between the second and third retries” and success with three total attempts. I use its explicit three-attempt acceptance outcome: two failed reads, then success on the third read. The original prompt remains unchanged in the recording. This interpretation supplies a coherent example without changing the stated counting rule.
+The prompt says both “between the second and third retries” and success with three total attempts. I use its explicit three-attempt acceptance outcome: two failed reads, then success on the third read. The recording preserves the prompt’s wording about retries. This interpretation supplies a coherent example without changing the stated counting rule.
 
 ![Collaboration proposal for bounded retries. The caller constructs a policy and invokes the library; the executor calls the caller-owned operation three times and returns its result. Green marks new subjects, blue changed subjects, and gray context.](collaboration.png)
 

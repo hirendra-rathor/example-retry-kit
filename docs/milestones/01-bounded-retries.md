@@ -22,7 +22,7 @@ With a limit of three attempts, the viewer should get the report eventually.
 With a limit of two, it should get the ReportNotReady exception from its
 second read. A permission error should reach the viewer immediately.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
 ```
 
 ## Recorded proposal
@@ -33,7 +33,7 @@ Application authors need Retry Kit to recover from selected transient failures w
 
 **Intentions, capabilities, and rules.** The shared starter contains an importable package and a report reader that always succeeds; its one smoke test confirms installation and output. It cannot retry a caller’s operation. The proposed capability lets an application select eligible exception classes and a total attempt count. Three attempts includes the initial call. A success returns the original object immediately; an unrelated failure escapes immediately; exhaustion re-raises the last eligible exception without wrapping it.
 
-The prompt says both “between the second and third retries” and success with three total attempts. I use its explicit three-attempt acceptance outcome: two failed reads, then success on the third read. The original prompt remains unchanged in the recording. This interpretation supplies a coherent example without changing the stated counting rule.
+The prompt says both “between the second and third retries” and success with three total attempts. I use its explicit three-attempt acceptance outcome: two failed reads, then success on the third read. The recording preserves the prompt’s wording about retries. This interpretation supplies a coherent example without changing the stated counting rule.
 
 ![Collaboration proposal for bounded retries. The caller constructs a policy and invokes the library; the executor calls the caller-owned operation three times and returns its result. Green marks new subjects, blue changed subjects, and gray context.](assets/01-bounded-retries/collaboration.svg)
 
@@ -100,6 +100,6 @@ uv run --locked python examples/read_report.py
 uv run --locked python -m pytest -q
 ```
 
-[Original prompt](assets/01-bounded-retries/prompt.txt) · [Saved proposal](assets/01-bounded-retries/proposal.md) · [Saved implementation report](assets/01-bounded-retries/implementation.md)
+[Saved prompt](assets/01-bounded-retries/prompt.txt) · [Saved proposal](assets/01-bounded-retries/proposal.md) · [Saved implementation report](assets/01-bounded-retries/implementation.md)
 
 [Recording index](README.md) · [Next milestone](02-capped-backoff.md)

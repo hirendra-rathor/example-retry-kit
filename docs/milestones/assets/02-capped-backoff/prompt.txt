@@ -13,4 +13,4 @@ succeeds, the viewer should get the report. If all four reads fail, it
 should get the fourth exception without another wait. I'd like to check
 those waits without sleeping in a test.
 
-Give me a design proposal [use $ca-design-proposal].
+Give me a design proposal [use $design-proposal].
