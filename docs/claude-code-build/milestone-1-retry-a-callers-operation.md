@@ -6,7 +6,7 @@
 
 ## Prompt
 
-The first prompt from the [build guide](../build-prompts.md#1-retry-a-callers-operation) uses the Claude Code command `/ca-design-proposal`.
+The first prompt from the [build guide](../build-prompts.md#1-retry-a-callers-operation) uses the Claude Code command `/design-proposal`.
 
 ```text
 I'd like to build Retry Kit, a small Python library for developers who need to
@@ -28,7 +28,7 @@ With a limit of three attempts, the viewer should get the report eventually.
 With a limit of two, it should get the ReportNotReady exception from its
 second read. A permission error should reach the viewer immediately.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## Design proposal (recorded)

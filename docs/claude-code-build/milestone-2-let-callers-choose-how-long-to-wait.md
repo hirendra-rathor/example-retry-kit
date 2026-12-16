@@ -6,7 +6,7 @@
 
 ## Prompt
 
-The second prompt from the [build guide](../build-prompts.md#2-let-callers-choose-how-long-to-wait) uses the Claude Code command `/ca-design-proposal`.
+The second prompt from the [build guide](../build-prompts.md#2-let-callers-choose-how-long-to-wait) uses the Claude Code command `/design-proposal`.
 
 ```text
 I'd like callers to be able to choose how long Retry Kit waits between
@@ -24,7 +24,7 @@ succeeds, the viewer should get the report. If all four reads fail, it
 should get the fourth exception without another wait. I'd like to check
 those waits without sleeping in a test.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## Design proposal (recorded)

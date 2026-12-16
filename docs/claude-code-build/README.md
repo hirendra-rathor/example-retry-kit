@@ -22,7 +22,7 @@ Each milestone commit includes the implementation, its tests, and the recording 
 
 - **Recorded and editorial text.** Quoted blocks are the Claude Code responses saved when they were presented. Each chapter identifies the milestone commit by its subject on `claude`.
 - **Diagrams and terminal captures.** The `diagrams/` folder contains the proposal figures as SVG and PNG. The `screenshots/` folder holds rendered terminal output from the report viewer and tests, alongside the plain-text transcripts.
-- **Prompts and authorization.** The published prompts use `/ca-design-proposal`, the command invoked in Claude Code. This branch’s build guide contains the recorded prompts. Run `git show starter:docs/build-prompts.md` for the practice guide. The build instruction gave standing authorization to implement each completed proposal.
+- **Prompts and authorization.** The published prompts use the current Claude Code command `/design-proposal`. This branch’s build guide contains the recorded prompts. Run `git show main:docs/build-prompts.md` for the practice guide. The build instruction gave standing authorization to implement each completed proposal.
 
 ## Build environment
 
@@ -32,5 +32,5 @@ The build session recorded the following environment.
 | --- | --- | --- |
 | Coding assistant | Claude Code 2.1.325, Claude desktop app | Build session record |
 | Model | Claude Opus 5.5 (`claude-opus-5-5`) | Build session record |
-| Design Proposal skill | `ca-design-proposal` | Installed skill marker `ca-design-proposal:v1` |
+| Skill | Design Proposal | Installed skill marker |
 | Python, pytest, uv | 3.12.13, 9.2.0, 0.11.16 | Toolchain recorded during the build |
