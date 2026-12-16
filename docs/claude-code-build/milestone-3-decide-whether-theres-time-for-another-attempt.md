@@ -6,7 +6,7 @@
 
 ## Prompt
 
-The third prompt from the [build guide](../build-prompts.md#3-decide-whether-theres-time-for-another-attempt) uses the Claude Code command `/ca-design-proposal`.
+The third prompt from the [build guide](../build-prompts.md#3-decide-whether-theres-time-for-another-attempt) uses the Claude Code command `/design-proposal`.
 
 ```text
 I'd like callers who have a deadline to be able to set a time budget for
@@ -24,7 +24,7 @@ it's still being prepared, the viewer should get the ReportNotReady exception
 from that second read without another wait. I'd like to check both outcomes
 with a clock we can control.
 
-Give me a design proposal [use /ca-design-proposal].
+Give me a design proposal [use /design-proposal].
 ```
 
 ## Design proposal (recorded)
